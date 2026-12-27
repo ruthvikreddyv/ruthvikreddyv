@@ -1,53 +1,63 @@
-<h1 align="center">Hi, I’m Ruthvik Reddy Veerannagari 👋</h1>
+# Hi, I’m Ruthvik Reddy Veerannagari 👋
 
-<p align="center"><strong>AI & Machine Learning · Graph Neural Networks · Research Software</strong></p>
+**AI & Machine Learning · Graph Neural Networks · Reinforcement Learning · Full-Stack Development**
 
-<p align="center">
-  <a href="https://ruthvik-portfolio-gules.vercel.app/#projects"><strong>Portfolio</strong></a>
-  &nbsp;·&nbsp;
-  <a href="#interactive-demos"><strong>Try my demos</strong></a>
-  &nbsp;·&nbsp;
-  <a href="#research"><strong>Research</strong></a>
-  &nbsp;·&nbsp;
-  <a href="#github-activity"><strong>GitHub activity</strong></a>
-</p>
+[**Portfolio**](https://ruthvik-portfolio-gules.vercel.app/#projects) · [**Interactive demos**](#interactive-demos) · [**All projects**](#all-projects) · [**Research**](#research) · [**GitHub activity**](#github-activity)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ruthvikreddyv&amp;label=Profile%20views&amp;color=6D28D9&amp;style=flat-square" alt="Profile views">
-</p>
+![Profile views](https://komarev.com/ghpvc/?username=ruthvikreddyv&label=Profile%20views&color=6D28D9&style=flat-square)
 
-I’m a Computer Science and Engineering graduate specializing in Data Science. I work on graph learning, reinforcement learning, and interactive tools for exploring technical ideas. At **IIIT Naya Raipur**, I researched graph-based resource allocation for cellular vehicle-to-everything (C-V2X) networks under **Prof. Rajarshi Mahapatra**. I also completed a software development internship at **Cypwng**.
+I’m a Computer Science and Engineering graduate based in Hyderabad, India. I work on graph-based learning and decision-making, and I build web applications and interactive tools that make technical ideas easier to explore.
+
+| Background | Details |
+| :--- | :--- |
+| **Education** | B.Tech in Computer Science and Engineering, specializing in Data Science · 2026 |
+| **Research experience** | IIIT Naya Raipur · Worked with Prof. Rajarshi Mahapatra on graph-based resource allocation for cellular vehicle-to-everything (C-V2X) networks |
+| **Software experience** | Completed a Software Development Internship at Cypwng |
+| **Research interests** | Graph neural networks, deep reinforcement learning, document intelligence, computer vision, and interactive scientific visualization |
 
 ## Interactive demos
 
-| Demo | Try this |
+| Open a demo | What to try |
 | :--- | :--- |
-| **[GNN-SPN V2X Explorer](https://ruthvik-portfolio-gules.vercel.app/research/gnn-spn.html)** | Pin an **Open road** scene, switch to **Rush hour**, and adjust the number of vehicles. Toggle roadside tower links to compare vehicle-to-vehicle and vehicle-to-infrastructure connections. |
-| **[GNN-D3QN V2X Explorer](https://ruthvik-portfolio-gules.vercel.app/research/gnn-d3qn.html)** | Step through **Connect → Estimate → Select** to see how a graph represents interference and how a dueling Q-network guides channel and power choices. |
-| **[ParkEase](https://parkease-demo-iota.vercel.app/)** | Simulate an arrival or departure and watch the nearest available parking bay change. |
+| **[GNN-SPN V2X Explorer](https://ruthvik-portfolio-gules.vercel.app/research/gnn-spn.html)** | Pin an open-road scene, switch to rush hour, adjust the number of vehicles, and toggle roadside tower links. |
+| **[GNN-D3QN V2X Explorer](https://ruthvik-portfolio-gules.vercel.app/research/gnn-d3qn.html)** | Step through **Connect → Estimate → Select** to see how graph learning and a dueling Q-network guide channel and power choices. |
+| **[ParkEase](https://parkease-demo-iota.vercel.app/)** | Simulate an arrival or departure and see which available parking bay is closest to the entrance. |
+| **[LendFundz](https://lendfundz.vercel.app/)** | Explore calculators for loans, investments, credit cards, insurance, and budgets. |
+| **[Field to Family](https://field-to-family.vercel.app/)** | Browse a multilingual produce catalog, build a basket, and preview the WhatsApp order handoff. |
 
-The two V2X explorers illustrate how the methods work using simulated traffic scenes.
+The V2X explorers illustrate concepts with simulated traffic scenes. The ParkEase browser demo uses a saved occupancy snapshot.
 
-<details>
-<summary><strong>Compare the two V2X approaches</strong></summary>
+## All projects
 
-| | GNN-SPN | GNN-D3QN |
+### Public repositories
+
+| Project | What it does | Link |
 | :--- | :--- | :--- |
-| **Learning signal** | Supervised labels for pretraining, followed by environment feedback during PPO fine-tuning | Environment rewards and temporal-difference targets |
-| **Decision mechanism** | A graph attention encoder feeds a policy that selects an action | A dueling Q-network estimates state value and the relative advantage of each action |
-| **What to explore** | How graph attention, pretraining, and policy refinement fit together | How interference relationships inform channel and power decisions |
+| **ArchViz-XR** | Converts research-paper diagrams into interactive 3D scenes using OCR, semantic graphs, and WebXR. Includes contextual voice Q&A and quizzes. | [Source](https://github.com/ruthvikreddyv/archviz-xr) |
+| **GNN-SPN** | Uses graph attention, supervised pretraining, and PPO fine-tuning for V2X resource allocation. Includes baseline and evaluation scripts. | [Source](https://github.com/ruthvikreddyv/gnn-spn) |
+| **EduChain** | Academic credential verification application with a research prototype for tracing evidence provenance, identifying contradictions, and testing decisions when evidence is removed. | [Source](https://github.com/ruthvikreddyv/educhain) · [Research docs](https://github.com/ruthvikreddyv/educhain/tree/main/research) |
+| **ParkEase** | Uses OpenCV to detect parking occupancy and an interactive dashboard to explore how arrivals and departures affect availability. | [Source](https://github.com/ruthvikreddyv/parkease) |
+| **MoodNest** | Account-free mood tracker and journal with a seven-day view, guided breathing, grounding exercises, and JSON export. Journal entries are stored in the current browser. | [Source](https://github.com/ruthvikreddyv/mental-health-tracker) |
+| **Contact Sheet** | Photo-sharing platform where event teams upload and curate photos, then publish a PIN-protected gallery for customers. Built with React, Express, TypeScript, and Prisma. | [Source](https://github.com/ruthvikreddyv/photo-sharing-platform) |
+| **Field to Family** | Mobile-first produce ordering site with English, Telugu, and Hindi product names, a Google Sheets catalog, and a WhatsApp order handoff. | [Source](https://github.com/ruthvikreddyv/field-to-family) |
+| **Personal Portfolio** | A collection of my software projects, research, and interactive V2X explainers. | [Source](https://github.com/ruthvikreddyv/ruthvik-portfolio) · [Website](https://ruthvik-portfolio-gules.vercel.app/#projects) |
+| **GitHub Profile** | The project directory and research overview displayed on this GitHub profile. | [Source](https://github.com/ruthvikreddyv/ruthvikreddyv) |
 
-**Start with the code** · [GNN-SPN implementation and evaluation scripts](https://github.com/ruthvikreddyv/gnn-spn)
+### Projects with private source
 
-</details>
+| Project | What it does | Public link |
+| :--- | :--- | :--- |
+| **GNN-D3QN** | Combines graph representations of wireless links with a Dueling Double DQN policy for channel and power allocation. | [Interactive explorer](https://ruthvik-portfolio-gules.vercel.app/research/gnn-d3qn.html) |
+| **LendFundz** | A personal finance education site with calculators and guides for comparing scenarios. | [Website](https://lendfundz.vercel.app/) |
+| **SkyGuard AI** | Hackathon proof of concept for classifying simulated drone radio-frequency signals and visualizing the classifications. | — |
+| **Seva Pravaham** | Telugu-first civic technology prototype that demonstrates application review, verification, and decision handoffs using fictional case records. | — |
+| **Opollo Medical** | Digital storefront with a searchable product catalog and an order-request workflow for a local store. | — |
 
 ## Visualization showcase
 
-### [ArchViz-XR](https://github.com/ruthvikreddyv/archviz-xr) · From research diagram to interactive 3D scene
+### ArchViz-XR · From a paper diagram to a 3D scene
 
-ArchViz-XR is a team project for exploring scientific diagrams in the browser. It extracts labels from a diagram, identifies how its concepts relate, and lays them out as a 3D scene. The project also includes contextual voice Q&A and a quiz.
-
-```mermaid
+~~~mermaid
 flowchart LR
     A[Research diagram] --> B[Text extraction]
     B --> C[Semantic graph]
@@ -62,76 +72,61 @@ flowchart LR
     class A,B input
     class C,D process
     class E,F,G output
-```
+~~~
 
 <details>
-<summary><strong>See the implementation and run the Transformer demo locally</strong></summary>
+<summary><strong>How ArchViz-XR works</strong></summary>
 
-- **Extraction and graph construction** · Tesseract and OpenCV extract text. spaCy, an LLM, and NetworkX help identify and represent concepts and relationships.
-- **Spatial layout** · NetworkX positions graph nodes in three dimensions. The pipeline exports node coordinates, edge labels, explanations, and quiz questions as JSON.
-- **Browser experience** · FastAPI serves the pipeline output. The React frontend uses Three.js and WebXR to present the scene.
+Tesseract and OpenCV extract text from a research diagram. The backend identifies concepts and relationships, then NetworkX assigns 3D coordinates to graph nodes. A React interface uses Three.js and WebXR to display the scene.
 
-Follow the repository setup to load the pre-cached Transformer diagram or analyze your own. [**ArchViz-XR setup →**](https://github.com/ruthvikreddyv/archviz-xr#setup--backend-python)
+[**Read the setup and try the Transformer example →**](https://github.com/ruthvikreddyv/archviz-xr)
 
 </details>
 
 ## Research
 
-My main interests are **graph representation learning**, **deep reinforcement learning**, and **constrained decision-making**. I use wireless systems as one application of those methods, alongside projects in document intelligence and research visualization.
+<details open>
+<summary><strong>C-V2X · Graph-based radio resource allocation</strong></summary>
 
-<details>
-<summary><strong>C-V2X · Graph learning for resource allocation</strong></summary>
+I study how vehicle links and their interference relationships can be represented as a graph for resource allocation. **GNN-SPN** learns a policy through supervised pretraining and PPO fine-tuning. **GNN-D3QN** uses a dueling value architecture and Double DQN updates to learn from environment rewards.
 
-I study how a graph can represent relationships between wireless links and support channel and power allocation decisions. The public GNN-SPN repository includes supervised pretraining, PPO fine-tuning, DDQN baseline scripts, and a vehicle-density sweep for comparing policies.
-
-[**Browse the implementation and experiments →**](https://github.com/ruthvikreddyv/gnn-spn)
+[**GNN-SPN implementation and evaluation scripts →**](https://github.com/ruthvikreddyv/gnn-spn)
 
 </details>
 
 <details>
-<summary><strong>O-RAN · Graph-based antenna–UE association</strong></summary>
+<summary><strong>SDR/O-RAN · Antenna–UE association</strong></summary>
 
-This work explores how an xApp can use graph learning to associate user equipment with candidate antennas. I built an SDR-based testbed with **srsRAN**, an **O-RAN Near-RT RIC**, and **USRP B210** hardware. The testbed received **E2SM-KPM telemetry over E2**. The antenna association policies were evaluated in simulation.
+I built an SDR testbed with srsRAN, USRP B210 hardware, and an O-RAN Near-RT RIC. The testbed received E2SM-KPM telemetry over E2. I evaluated graph-based antenna association policies with sequential greedy and Hungarian decoding in simulation.
 
 </details>
 
 <details>
-<summary><strong>EduChain · Evidence and provenance in credential verification</strong></summary>
+<summary><strong>EduChain · Evidence and provenance</strong></summary>
 
-EduChain includes an academic credential verification application and a research prototype for reasoning over evidence. The prototype looks for contradictions, tracks provenance, and checks how a decision changes when evidence is removed. Its repository includes tests and a reproducible synthetic evaluation.
+I explore how credential verification can account for shared sources, contradicting evidence, and observations that change a decision when removed. The prototype includes a local test suite and a synthetic evaluation.
 
-[**Read the research documentation →**](https://github.com/ruthvikreddyv/educhain/tree/main/research)
+[**Method, tests, and evaluation commands →**](https://github.com/ruthvikreddyv/educhain/tree/main/research)
 
 </details>
-
-## More projects
-
-| Project | What I built |
-| :--- | :--- |
-| **[ParkEase](https://github.com/ruthvikreddyv/parkease)** | An OpenCV parking occupancy detector and a browser demo that shows which available bay is closest to the entrance. |
-| **[Field to Family](https://github.com/ruthvikreddyv/field-to-family)** | A multilingual vegetable-ordering site with a Google Sheets catalog and a WhatsApp handoff for orders. |
-| **[Personal portfolio](https://github.com/ruthvikreddyv/ruthvik-portfolio)** | A home for my software projects, research, and browser-based V2X explainers. |
 
 ## Tech stack
 
-**Machine learning and data**
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-EA8600?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-285A8E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-B85500?style=flat-square&logo=tensorflow&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-**Software and visualization**
-
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-007D70?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-202630?style=flat-square&logo=threedotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1460AA?style=flat-square&logo=docker&logoColor=white)
+
+| Area | Tools |
+| :--- | :--- |
+| **Machine learning and data** | PyTorch, TensorFlow, scikit-learn, NumPy, pandas, OpenCV |
+| **Web and back end** | Python, Django, FastAPI, React, Next.js, Node.js, TypeScript, PostgreSQL |
+| **Visualization and experiments** | Matplotlib, NetworkX, Three.js, WebXR, LaTeX |
+| **Development and deployment** | Git, Docker, Vercel, AWS Amplify |
 
 ## GitHub activity
 
@@ -140,12 +135,12 @@ EduChain includes an academic credential verification application and a research
 <details>
 <summary><strong>Show more GitHub statistics</strong></summary>
 
-[![GitHub activity stats for ruthvikreddyv](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ruthvikreddyv&theme=github_dark)](https://github.com/ruthvikreddyv?tab=repositories)
+[![GitHub activity statistics](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ruthvikreddyv&theme=github_dark)](https://github.com/ruthvikreddyv?tab=repositories)
 
 </details>
 
 ---
 
-I’m interested in collaborating on **graph learning**, **applied reinforcement learning**, and **interactive tools for research and education**.
+I’m interested in collaborating on **graph learning, applied reinforcement learning, and interactive tools for research and education**.
 
 [**Visit my portfolio**](https://ruthvik-portfolio-gules.vercel.app/#projects) · [**Browse my public repositories**](https://github.com/ruthvikreddyv?tab=repositories)
