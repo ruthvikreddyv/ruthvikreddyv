@@ -1,4 +1,4 @@
-# Hi, I’m Ruthvik Reddy Veerannagari 👋
+# Hi, I’m Ruthvik Reddy Veerannagari 
 
 **AI & Machine Learning · Graph Neural Networks · Reinforcement Learning · Full-Stack Development**
 
