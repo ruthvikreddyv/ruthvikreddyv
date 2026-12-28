@@ -1,5 +1,4 @@
-# Hi, I’m Ruthvik Reddy Veerannagari 
-
+# Hi, I’m Ruthvik Reddy Veerannagari
 **AI & Machine Learning · Graph Neural Networks · Reinforcement Learning · Full-Stack Development**
 
 [**Portfolio**](https://ruthvik-portfolio-gules.vercel.app/#projects) · [**Interactive demos**](#interactive-demos) · [**All projects**](#all-projects) · [**Research**](#research) · [**GitHub activity**](#github-activity)
@@ -23,7 +22,10 @@ I’m a Computer Science and Engineering graduate based in Hyderabad, India. I w
 | **[GNN-D3QN V2X Explorer](https://ruthvik-portfolio-gules.vercel.app/research/gnn-d3qn.html)** | Step through **Connect → Estimate → Select** to see how graph learning and a dueling Q-network guide channel and power choices. |
 | **[ParkEase](https://parkease-demo-iota.vercel.app/)** | Simulate an arrival or departure and see which available parking bay is closest to the entrance. |
 | **[LendFundz](https://lendfundz.vercel.app/)** | Explore calculators for loans, investments, credit cards, insurance, and budgets. |
-| **[Field to Family](https://field-to-family.vercel.app/)** | Browse a multilingual produce catalog, build a basket, and preview the WhatsApp order handoff. |
+| **[Field to Family](https://field-to-family.vercel.app/)** | Browse produce in English, Telugu, and Hindi and preview the WhatsApp order handoff. |
+| **[ArchViz-XR](https://archviz-xr-nlp.vercel.app/)** | Explore the Transformer example or upload a diagram to inspect its 3D graph. |
+| **[Contact Sheet](https://photo-sharing-platform-five.vercel.app/)** | Explore the workflow for team uploads, photo curation, and PIN-protected galleries. |
+| **[MoodNest](https://mental-health-tracker-rosy.vercel.app/)** | Try a mood check-in or browse the guided breathing and grounding exercises. |
 
 The V2X explorers illustrate concepts with simulated traffic scenes. The ParkEase browser demo uses a saved occupancy snapshot.
 
@@ -50,15 +52,15 @@ The V2X explorers illustrate concepts with simulated traffic scenes. The ParkEas
 | **GNN-D3QN** | Combines graph representations of wireless links with a Dueling Double DQN policy for channel and power allocation. | [Interactive explorer](https://ruthvik-portfolio-gules.vercel.app/research/gnn-d3qn.html) |
 | **LendFundz** | A personal finance education site with calculators and guides for comparing scenarios. | [Website](https://lendfundz.vercel.app/) |
 | **SkyGuard AI** | Hackathon proof of concept for classifying simulated drone radio-frequency signals and visualizing the classifications. | — |
-| **Seva Pravaham** | Telugu-first civic technology prototype that demonstrates application review, verification, and decision handoffs using fictional case records. | — |
-| **Opollo Medical** | Digital storefront with a searchable product catalog and an order-request workflow for a local store. | — |
+| **Seva Pravaham** | Telugu-first civic technology prototype that demonstrates application review, verification, and decision handoffs using fictional case records. | [Demo](https://seva-pravaham.vercel.app/) |
+| **Opollo Medical** | Digital storefront with a searchable product catalog and an order-request workflow for a local store. | [Storefront](https://opollo-medical-vantimamidi.vercel.app/) |
 
 ## Visualization showcase
 
 ### ArchViz-XR · From a paper diagram to a 3D scene
 
 ~~~mermaid
-flowchart LR
+flowchart TD
     A[Research diagram] --> B[Text extraction]
     B --> C[Semantic graph]
     C --> D[3D layout]
@@ -97,7 +99,7 @@ I study how vehicle links and their interference relationships can be represente
 <details>
 <summary><strong>SDR/O-RAN · Antenna–UE association</strong></summary>
 
-I built an SDR testbed with srsRAN, USRP B210 hardware, and an O-RAN Near-RT RIC. The testbed received E2SM-KPM telemetry over E2. I evaluated graph-based antenna association policies with sequential greedy and Hungarian decoding in simulation.
+I built an SDR testbed with srsRAN, USRP B210 hardware, and an O-RAN Near-RT RIC and confirmed E2SM-KPM telemetry over E2. In simulation, I compared sequential greedy and Hungarian decoding for graph-based antenna–UE association.
 
 </details>
 
