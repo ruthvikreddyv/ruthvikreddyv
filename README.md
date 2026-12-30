@@ -1,7 +1,8 @@
 # Hi, I’m Ruthvik Reddy Veerannagari
+
 **AI & Machine Learning · Graph Neural Networks · Reinforcement Learning · Full-Stack Development**
 
-[**Portfolio**](https://ruthvik-portfolio-gules.vercel.app/#projects) · [**Interactive demos**](#interactive-demos) · [**All projects**](#all-projects) · [**Research**](#research) · [**GitHub activity**](#github-activity)
+[**Portfolio**](https://ruthvik-portfolio-gules.vercel.app/#projects) · [**Interactive demos**](#interactive-demos) · [**All projects**](#all-projects) · [**Showcase**](#visualization-showcase) · [**Research**](#research) · [**GitHub activity**](#github-activity)
 
 ![Profile views](https://komarev.com/ghpvc/?username=ruthvikreddyv&label=Profile%20views&color=6D28D9&style=flat-square)
 
@@ -22,52 +23,50 @@ I’m a Computer Science and Engineering graduate based in Hyderabad, India. I w
 | **[GNN-D3QN V2X Explorer](https://ruthvik-portfolio-gules.vercel.app/research/gnn-d3qn.html)** | Step through **Connect → Estimate → Select** to see how graph learning and a dueling Q-network guide channel and power choices. |
 | **[ParkEase](https://parkease-demo-iota.vercel.app/)** | Simulate an arrival or departure and see which available parking bay is closest to the entrance. |
 | **[LendFundz](https://lendfundz.vercel.app/)** | Explore calculators for loans, investments, credit cards, insurance, and budgets. |
-| **[Field to Family](https://field-to-family.vercel.app/)** | Browse produce in English, Telugu, and Hindi and preview the WhatsApp order handoff. |
+| **[Field to Family](https://field-to-family.vercel.app/)** | Browse produce in English, Telugu, and Hindi, then preview the WhatsApp order handoff. |
 | **[ArchViz-XR](https://archviz-xr-nlp.vercel.app/)** | Explore the Transformer example or upload a diagram to inspect its 3D graph. |
 | **[Contact Sheet](https://photo-sharing-platform-five.vercel.app/)** | Explore the workflow for team uploads, photo curation, and PIN-protected galleries. |
 | **[MoodNest](https://mental-health-tracker-rosy.vercel.app/)** | Try a mood check-in or browse the guided breathing and grounding exercises. |
+| **[EduChain](https://educhain-blush.vercel.app/)** | Try the document workflow with a synthetic, text-based credential PDF. |
+| **[Seva Pravaham](https://seva-pravaham.vercel.app/)** | Explore the Telugu-first demo for fictional applications or open the Telangana directory. |
+| **[Opollo Medical](https://opollo-medical-vantimamidi.vercel.app/)** | Search the product catalog and explore the availability enquiry flow. |
 
 The V2X explorers illustrate concepts with simulated traffic scenes. The ParkEase browser demo uses a saved occupancy snapshot.
 
 ## All projects
 
-### Public repositories
-
-| Project | What it does | Link |
-| :--- | :--- | :--- |
-| **ArchViz-XR** | Converts research-paper diagrams into interactive 3D scenes using OCR, semantic graphs, and WebXR. Includes contextual voice Q&A and quizzes. | [Source](https://github.com/ruthvikreddyv/archviz-xr) |
-| **GNN-SPN** | Uses graph attention, supervised pretraining, and PPO fine-tuning for V2X resource allocation. Includes baseline and evaluation scripts. | [Source](https://github.com/ruthvikreddyv/gnn-spn) |
-| **EduChain** | Academic credential verification application with a research prototype for tracing evidence provenance, identifying contradictions, and testing decisions when evidence is removed. | [Source](https://github.com/ruthvikreddyv/educhain) · [Research docs](https://github.com/ruthvikreddyv/educhain/tree/main/research) |
-| **ParkEase** | Uses OpenCV to detect parking occupancy and an interactive dashboard to explore how arrivals and departures affect availability. | [Source](https://github.com/ruthvikreddyv/parkease) |
-| **MoodNest** | Account-free mood tracker and journal with a seven-day view, guided breathing, grounding exercises, and JSON export. Journal entries are stored in the current browser. | [Source](https://github.com/ruthvikreddyv/mental-health-tracker) |
-| **Contact Sheet** | Photo-sharing platform where event teams upload and curate photos, then publish a PIN-protected gallery for customers. Built with React, Express, TypeScript, and Prisma. | [Source](https://github.com/ruthvikreddyv/photo-sharing-platform) |
-| **Field to Family** | Mobile-first produce ordering site with English, Telugu, and Hindi product names, a Google Sheets catalog, and a WhatsApp order handoff. | [Source](https://github.com/ruthvikreddyv/field-to-family) |
-| **Personal Portfolio** | A collection of my software projects, research, and interactive V2X explainers. | [Source](https://github.com/ruthvikreddyv/ruthvik-portfolio) · [Website](https://ruthvik-portfolio-gules.vercel.app/#projects) |
-| **GitHub Profile** | The project directory and research overview displayed on this GitHub profile. | [Source](https://github.com/ruthvikreddyv/ruthvikreddyv) |
-
-### Projects with private source
-
-| Project | What it does | Public link |
-| :--- | :--- | :--- |
-| **GNN-D3QN** | Combines graph representations of wireless links with a Dueling Double DQN policy for channel and power allocation. | [Interactive explorer](https://ruthvik-portfolio-gules.vercel.app/research/gnn-d3qn.html) |
-| **LendFundz** | A personal finance education site with calculators and guides for comparing scenarios. | [Website](https://lendfundz.vercel.app/) |
-| **SkyGuard AI** | Hackathon proof of concept for classifying simulated drone radio-frequency signals and visualizing the classifications. | — |
-| **Seva Pravaham** | Telugu-first civic technology prototype that demonstrates application review, verification, and decision handoffs using fictional case records. | [Demo](https://seva-pravaham.vercel.app/) |
-| **Opollo Medical** | Digital storefront with a searchable product catalog and an order-request workflow for a local store. | [Storefront](https://opollo-medical-vantimamidi.vercel.app/) |
+| Project | Area | Demo or overview | Source |
+| --- | --- | --- | --- |
+| [ArchViz-XR](#archviz-xr) | Scientific visualization | [Open](https://archviz-xr-nlp.vercel.app/) | [GitHub](https://github.com/ruthvikreddyv/archviz-xr) |
+| [GNN-SPN](#gnn-spn) | C-V2X research | [Open](https://ruthvik-portfolio-gules.vercel.app/research/gnn-spn.html) | [GitHub](https://github.com/ruthvikreddyv/gnn-spn) |
+| [GNN-D3QN](#gnn-d3qn) | C-V2X research | [Open](https://ruthvik-portfolio-gules.vercel.app/research/gnn-d3qn.html) | Private |
+| [EduChain](#educhain) | Credential verification | [Open](https://educhain-blush.vercel.app/) | [GitHub](https://github.com/ruthvikreddyv/educhain) |
+| [ParkEase](#parkease) | Computer vision | [Open](https://parkease-demo-iota.vercel.app/) | [GitHub](https://github.com/ruthvikreddyv/parkease) |
+| [MoodNest](#moodnest) | Personal reflection | [Open](https://mental-health-tracker-rosy.vercel.app/) | [GitHub](https://github.com/ruthvikreddyv/mental-health-tracker) |
+| [Contact Sheet](#contact-sheet) | Photo sharing | [Open](https://photo-sharing-platform-five.vercel.app/) | [GitHub](https://github.com/ruthvikreddyv/photo-sharing-platform) |
+| [Field to Family](#field-to-family) | Local commerce | [Open](https://field-to-family.vercel.app/) | [GitHub](https://github.com/ruthvikreddyv/field-to-family) |
+| [LendFundz](#lendfundz) | Personal-finance education | [Open](https://lendfundz.vercel.app/) | Private |
+| [Seva Pravaham](#seva-pravaham) | Civic technology | [Open](https://seva-pravaham.vercel.app/) | Private |
+| [Opollo Medical](#opollo-medical) | Local commerce | [Open](https://opollo-medical-vantimamidi.vercel.app/) | Private |
+| [SkyGuard AI](#skyguard-ai) | Simulated RF research | [Overview](https://ruthvik-portfolio-gules.vercel.app/#projects) | Private |
+| [Personal Portfolio](#personal-portfolio) | Research and software portfolio | [Open](https://ruthvik-portfolio-gules.vercel.app/) | [GitHub](https://github.com/ruthvikreddyv/ruthvik-portfolio) |
 
 ## Visualization showcase
 
-### ArchViz-XR · From a paper diagram to a 3D scene
+### ArchViz-XR
+
+Turns a research diagram into an interactive 3D graph with contextual questions and a quiz.
+
+[**Open ArchViz-XR**](https://archviz-xr-nlp.vercel.app/) · [**Browse source**](https://github.com/ruthvikreddyv/archviz-xr)
 
 ~~~mermaid
 flowchart TD
-    A[Research diagram] --> B[Text extraction]
-    B --> C[Semantic graph]
-    C --> D[3D layout]
-    D --> E[WebXR viewer]
+    A["Research diagram"] --> B["Text and layout extraction"]
+    B --> C["Semantic graph"]
+    C --> D["3D layout"]
+    D --> E["WebXR viewer"]
     C --> F["Voice Q&A"]
-    C --> G[Quiz]
-
+    C --> G["Quiz"]
     classDef input fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A
     classDef process fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95
     classDef output fill:#CCFBF1,stroke:#0D9488,color:#134E4A
@@ -77,11 +76,335 @@ flowchart TD
 ~~~
 
 <details>
-<summary><strong>How ArchViz-XR works</strong></summary>
+<summary>Workflow and project preview</summary>
 
-Tesseract and OpenCV extract text from a research diagram. The backend identifies concepts and relationships, then NetworkX assigns 3D coordinates to graph nodes. A React interface uses Three.js and WebXR to display the scene.
+OCR extracts labels from an uploaded image or PDF. The pipeline identifies concepts and relationships, then assigns spatial coordinates to the resulting graph. Try the Transformer example to see how the same graph supports the viewer, questions, and quiz.
 
-[**Read the setup and try the Transformer example →**](https://github.com/ruthvikreddyv/archviz-xr)
+![Portfolio preview for ArchViz-XR](https://raw.githubusercontent.com/ruthvikreddyv/ruthvik-portfolio/main/public/work/archviz-xr.svg)
+
+**Built with** Python, FastAPI, Tesseract, NetworkX, React, Three.js, WebXR
+
+</details>
+
+### GNN-SPN
+
+Learns radio channel and transmit-power choices for simulated vehicle links through supervised pretraining and PPO.
+
+[**Open the V2X explorer**](https://ruthvik-portfolio-gules.vercel.app/research/gnn-spn.html) · [**Browse source**](https://github.com/ruthvikreddyv/gnn-spn)
+
+<details>
+<summary>Workflow and project preview</summary>
+
+Bit-error-rate-constrained labels guide the first training phase. PPO then fine-tunes the policy with simulator rewards. The repository includes a DDQN baseline and a density sweep across 20–100 vehicles.
+
+![Portfolio preview for GNN-SPN](https://raw.githubusercontent.com/ruthvikreddyv/ruthvik-portfolio/main/public/work/gnn-spn.svg)
+
+~~~mermaid
+flowchart TD
+    A["Simulated vehicle links"] --> B["Graph attention encoder"]
+    C["Feasible action labels"] --> D["Supervised pretraining"]
+    B --> D
+    D --> E["PPO fine-tuning"]
+    F["Simulator rewards"] --> E
+    E --> G["Channel and power policy"]
+~~~
+
+**Built with** Python, TensorFlow, graph attention, PPO
+
+</details>
+
+### GNN-D3QN
+
+Uses graph learning and a dueling value network to allocate radio resources in simulated traffic.
+
+[**Open the V2X explorer**](https://ruthvik-portfolio-gules.vercel.app/research/gnn-d3qn.html)
+
+<details>
+<summary>Workflow and project preview</summary>
+
+The graph encoder represents relationships among vehicle links. The dueling Q-network scores channel and power choices, and the simulator provides rewards for training. In the explorer, step through Connect, Estimate, and Select.
+
+![Portfolio preview for GNN-D3QN](https://raw.githubusercontent.com/ruthvikreddyv/ruthvik-portfolio/main/public/work/gnn-d3qn.svg)
+
+~~~mermaid
+flowchart TD
+    A["Vehicle link state"] --> B["Graph encoder"]
+    B --> C["State value"]
+    B --> D["Action advantages"]
+    C --> E["Action scores"]
+    D --> E
+    E --> F["Channel and power choice"]
+~~~
+
+**Built with** Python, TensorFlow, graph neural networks, Dueling Double DQN
+
+</details>
+
+### EduChain
+
+Extracts fields from academic PDFs and calculates fingerprints for an optional wallet-connected registry.
+
+[**Open EduChain**](https://educhain-blush.vercel.app/) · [**Browse source**](https://github.com/ruthvikreddyv/educhain) · [**Research guide**](https://github.com/ruthvikreddyv/educhain/tree/main/research)
+
+<details>
+<summary>Workflow and project preview</summary>
+
+The app extracts labelled fields from text-based PDFs and returns a SHA-256 fingerprint. A separate research prototype explores how shared sources, missing observations, or contradictions affect a credential decision.
+
+![Portfolio preview for EduChain](https://raw.githubusercontent.com/ruthvikreddyv/ruthvik-portfolio/main/public/work/educhain.svg)
+
+~~~mermaid
+flowchart TD
+    A["Text-based credential PDF"] --> B["PDF parser"]
+    B --> C["Extracted credential fields"]
+    A --> D["Document fingerprint"]
+    D --> E["Optional registry lookup"]
+    E --> F["Registration and revocation status"]
+~~~
+
+**Built with** Next.js, FastAPI, pypdf, Solidity, Hardhat
+
+</details>
+
+### ParkEase
+
+Visualizes parking bay occupancy and recommends the closest available space from a saved snapshot.
+
+[**Try the parking simulation**](https://parkease-demo-iota.vercel.app/) · [**Browse source**](https://github.com/ruthvikreddyv/parkease)
+
+<details>
+<summary>Workflow and project preview</summary>
+
+Change a bay’s occupancy to simulate an arrival or departure and see the recommendation update. The repository also documents an optional local camera worker and a separate account-backed reservation service.
+
+![Portfolio preview for ParkEase](https://raw.githubusercontent.com/ruthvikreddyv/ruthvik-portfolio/main/public/work/parkease.webp)
+
+~~~mermaid
+flowchart TD
+    A["Selected parking bay"] --> B{"Simulated event"}
+    B -->|Arrival| C["Mark occupied"]
+    B -->|Departure| D["Mark available"]
+    C --> E["Recompute available bays"]
+    D --> E
+    E --> F["Recommend nearest bay"]
+~~~
+
+**Built with** Python, OpenCV, Flask, JavaScript
+
+</details>
+
+### MoodNest
+
+Offers account-free mood check-ins, journaling, guided breathing, and grounding exercises.
+
+[**Open MoodNest**](https://mental-health-tracker-rosy.vercel.app/) · [**Browse source**](https://github.com/ruthvikreddyv/mental-health-tracker)
+
+<details>
+<summary>Workflow and project preview</summary>
+
+A quick check-in stores a mood. An expanded check-in adds optional context. The seven-day view lists entries for the selected date, and JSON export lets users keep a copy of their browser-local data.
+
+![Portfolio preview for MoodNest](https://raw.githubusercontent.com/ruthvikreddyv/ruthvik-portfolio/main/public/work/mental-health-tracker.svg)
+
+~~~mermaid
+flowchart TD
+    A["Mood check-in"] --> B{"Add context?"}
+    B -->|Quick log| C["Save mood"]
+    B -->|Optional notes| D["Save mood and context"]
+    C --> E["Browser storage"]
+    D --> E
+    E --> F["Seven-day history"]
+    E --> G["JSON export"]
+~~~
+
+**Built with** Python, Django, JavaScript, browser storage
+
+</details>
+
+### Contact Sheet
+
+Lets event teams collaborate on uploads and send customers a PIN-protected gallery.
+
+[**Open Contact Sheet**](https://photo-sharing-platform-five.vercel.app/) · [**Browse source**](https://github.com/ruthvikreddyv/photo-sharing-platform)
+
+<details>
+<summary>Workflow and project preview</summary>
+
+Team members upload photos to assigned events. When the lead publishes a selection, customers get a link and PIN for that snapshot. A later selection takes effect when the gallery is published again.
+
+![Portfolio preview for Contact Sheet](https://raw.githubusercontent.com/ruthvikreddyv/ruthvik-portfolio/main/public/work/photo-sharing-platform.svg)
+
+~~~mermaid
+flowchart TD
+    A["Team uploads"] --> B["Lead selects photos"]
+    B --> C["Publish gallery snapshot"]
+    C --> D{"Customer enters PIN"}
+    D -->|Accepted| E["Show published photos"]
+    D -->|Rejected| F["Ask again"]
+~~~
+
+**Built with** React, TypeScript, Express, Prisma
+
+</details>
+
+### Field to Family
+
+A Hyderabad produce storefront with English, Telugu, and Hindi product labels.
+
+[**Browse the produce storefront**](https://field-to-family.vercel.app/) · [**Browse source**](https://github.com/ruthvikreddyv/field-to-family)
+
+<details>
+<summary>Workflow and project preview</summary>
+
+Customers build a basket, check delivery eligibility, and finalize the handoff in WhatsApp. When the shop connects Google Sheets, staff can manage the catalog and review order references.
+
+![Portfolio preview for Field to Family](https://raw.githubusercontent.com/ruthvikreddyv/ruthvik-portfolio/main/public/work/field-to-family.svg)
+
+~~~mermaid
+flowchart TD
+    A["Product catalog"] --> B["Customer basket"]
+    B --> C{"Delivery check"}
+    C -->|Serviceable| D["Prepare order"]
+    C -->|Outside area| E["Review address"]
+    D --> F["WhatsApp draft"]
+    D --> G["Order sheet when connected"]
+~~~
+
+**Built with** Next.js, React, Google Sheets, Apps Script
+
+</details>
+
+### LendFundz
+
+Offers calculators and guides for comparing loans, investments, insurance, credit cards, and budgets.
+
+[**Explore the calculators**](https://lendfundz.vercel.app/)
+
+<details>
+<summary>Workflow and project preview</summary>
+
+Visitors can compare scenarios without an account. Signed-in users can save shortcuts to guides and calculators. The Vercel and AWS builds have separate accounts and saved pages.
+
+![Portfolio preview for LendFundz](https://raw.githubusercontent.com/ruthvikreddyv/ruthvik-portfolio/main/public/work/lendfundz.svg)
+
+~~~mermaid
+flowchart TD
+    A["Finance topic"] --> B["Pick a calculator"]
+    A --> C["Read a guide"]
+    B --> D["Enter scenario values"]
+    D --> E["Review the estimate"]
+    B --> F["Optional saved shortcut"]
+    C --> F
+~~~
+
+**Built with** Django, JavaScript, Node.js, Vercel, AWS Amplify
+
+</details>
+
+### Seva Pravaham
+
+A Telugu-first demo for reviewing, verifying, and deciding fictional income certificate applications.
+
+[**Open the fictional-data demo**](https://seva-pravaham.vercel.app/) · [**Browse the directory**](https://seva-pravaham.vercel.app/telangana)
+
+<details>
+<summary>Workflow and project preview</summary>
+
+Each staff role has a separate review stage. Decisions and returns are recorded in an audit history. The public demo also includes a browsable Telangana directory.
+
+![Portfolio preview for Seva Pravaham](https://raw.githubusercontent.com/ruthvikreddyv/ruthvik-portfolio/main/public/work/seva-pravaham.svg)
+
+~~~mermaid
+flowchart TD
+    A["Clerk review"] --> B["Field or desk verification"]
+    B --> C{"Officer decision"}
+    C -->|Approve| D["Watermarked demo acknowledgement"]
+    C -->|Reject| E["Recorded decision"]
+    C -->|Return| F["Record correction request"]
+    F --> G["Resume at recorded stage"]
+~~~
+
+**Built with** Next.js, TypeScript, SQLite, PostgreSQL
+
+</details>
+
+### Opollo Medical
+
+A searchable storefront and order-enquiry workflow for a local pharmacy and general store.
+
+[**Browse the storefront**](https://opollo-medical-vantimamidi.vercel.app/)
+
+<details>
+<summary>Workflow and project preview</summary>
+
+Customers browse a public catalog and request a product size or quantity. Store staff check availability and price before confirming the request.
+
+![Portfolio preview for Opollo Medical](https://raw.githubusercontent.com/ruthvikreddyv/ruthvik-portfolio/main/public/work/opollo-medical.svg)
+
+~~~mermaid
+flowchart TD
+    A["Product catalog"] --> B["Customer enquiry"]
+    B --> C["Staff check stock and price"]
+    C --> D{"Can fulfil?"}
+    D -->|Yes| E["Confirm request"]
+    D -->|No| F["Follow up with customer"]
+~~~
+
+**Built with** JavaScript, Python, Excel, Vercel
+
+</details>
+
+### SkyGuard AI
+
+A hackathon proof of concept for classifying simulated radio-frequency spectrograms and replaying results in a dashboard.
+
+[**See the portfolio overview**](https://ruthvik-portfolio-gules.vercel.app/#projects)
+
+<details>
+<summary>Workflow and project preview</summary>
+
+The replay shows recorded classifications and anomaly indicators for scripted events. The evaluation uses synthetic data. A project overview is available in the public portfolio.
+
+![Portfolio preview for SkyGuard AI](https://raw.githubusercontent.com/ruthvikreddyv/ruthvik-portfolio/main/public/work/skyguard-ai.svg)
+
+~~~mermaid
+flowchart TD
+    A["Simulated RF data"] --> B["Spectrograms"]
+    B --> C["Classification output"]
+    B --> D["Anomaly indicators"]
+    C --> E["Scripted replay"]
+    D --> E
+    E --> F["Browser dashboard"]
+~~~
+
+**Built with** Python, PyTorch, browser dashboard
+
+</details>
+
+### Personal Portfolio
+
+Collects my software projects, publications, experience, and interactive C-V2X explainers in one site.
+
+[**Visit the portfolio**](https://ruthvik-portfolio-gules.vercel.app/) · [**Browse source**](https://github.com/ruthvikreddyv/ruthvik-portfolio)
+
+<details>
+<summary>Workflow and project preview</summary>
+
+The project catalog links to live demos and public repositories. The standalone V2X explorers illustrate policy decisions with simulated traffic scenes and can be opened directly.
+
+![Portfolio preview for Personal Portfolio](https://raw.githubusercontent.com/ruthvikreddyv/ruthvik-portfolio/main/public/work/ruthvik-portfolio.svg)
+
+~~~mermaid
+flowchart TD
+    A["Portfolio"] --> B["Project catalog"]
+    A --> C["Research record"]
+    B --> D["Demos and source"]
+    C --> E["Publication details"]
+    B --> F["V2X explainers"]
+    C --> F
+~~~
+
+**Built with** Next.js, React, TypeScript, Tailwind CSS
 
 </details>
 
@@ -100,6 +423,16 @@ I study how vehicle links and their interference relationships can be represente
 <summary><strong>SDR/O-RAN · Antenna–UE association</strong></summary>
 
 I built an SDR testbed with srsRAN, USRP B210 hardware, and an O-RAN Near-RT RIC and confirmed E2SM-KPM telemetry over E2. In simulation, I compared sequential greedy and Hungarian decoding for graph-based antenna–UE association.
+
+~~~mermaid
+flowchart TD
+    A["srsRAN gNB and USRP B210"] -->|E2SM-KPM reports| B["Near-RT RIC telemetry"]
+    C["Simulated channel inputs"] --> D["GNN association scores"]
+    D --> E["Sequential greedy decoding"]
+    D --> F["Hungarian decoding"]
+    E --> G["Simulation comparison"]
+    F --> G
+~~~
 
 </details>
 
