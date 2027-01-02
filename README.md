@@ -2,7 +2,7 @@
 
 **AI & Machine Learning · Graph Neural Networks · Reinforcement Learning · Full-Stack Development**
 
-[**Portfolio**](https://ruthvik-portfolio-gules.vercel.app/#projects) · [**Interactive demos**](#interactive-demos) · [**All projects**](#all-projects) · [**Showcase**](#visualization-showcase) · [**Research**](#research) · [**GitHub activity**](#github-activity)
+[**Portfolio**](https://ruthvik-portfolio-gules.vercel.app/#projects) · [**Live demos**](#live-demos) · [**Showcase**](#visualization-showcase) · [**Research**](#research) · [**GitHub activity**](#github-activity)
 
 ![Profile views](https://komarev.com/ghpvc/?username=ruthvikreddyv&label=Profile%20views&color=6D28D9&style=flat-square)
 
@@ -15,7 +15,7 @@ I’m a Computer Science and Engineering graduate based in Hyderabad, India. I w
 | **Software experience** | Completed a Software Development Internship at Cypwng |
 | **Research interests** | Graph neural networks, deep reinforcement learning, document intelligence, computer vision, and interactive scientific visualization |
 
-## Interactive demos
+## Live demos
 
 | Open a demo | What to try |
 | :--- | :--- |
@@ -32,24 +32,6 @@ I’m a Computer Science and Engineering graduate based in Hyderabad, India. I w
 | **[Opollo Medical](https://opollo-medical-vantimamidi.vercel.app/)** | Search the product catalog and explore the availability enquiry flow. |
 
 The V2X explorers illustrate concepts with simulated traffic scenes. The ParkEase browser demo uses a saved occupancy snapshot.
-
-## All projects
-
-| Project | Area | Demo or overview | Source |
-| --- | --- | --- | --- |
-| [ArchViz-XR](#archviz-xr) | Scientific visualization | [Open](https://archviz-xr-nlp.vercel.app/) | [GitHub](https://github.com/ruthvikreddyv/archviz-xr) |
-| [GNN-SPN](#gnn-spn) | C-V2X research | [Open](https://ruthvik-portfolio-gules.vercel.app/research/gnn-spn.html) | [GitHub](https://github.com/ruthvikreddyv/gnn-spn) |
-| [GNN-D3QN](#gnn-d3qn) | C-V2X research | [Open](https://ruthvik-portfolio-gules.vercel.app/research/gnn-d3qn.html) | Private |
-| [EduChain](#educhain) | Credential verification | [Open](https://educhain-blush.vercel.app/) | [GitHub](https://github.com/ruthvikreddyv/educhain) |
-| [ParkEase](#parkease) | Computer vision | [Open](https://parkease-demo-iota.vercel.app/) | [GitHub](https://github.com/ruthvikreddyv/parkease) |
-| [MoodNest](#moodnest) | Personal reflection | [Open](https://mental-health-tracker-rosy.vercel.app/) | [GitHub](https://github.com/ruthvikreddyv/mental-health-tracker) |
-| [Contact Sheet](#contact-sheet) | Photo sharing | [Open](https://photo-sharing-platform-five.vercel.app/) | [GitHub](https://github.com/ruthvikreddyv/photo-sharing-platform) |
-| [Field to Family](#field-to-family) | Local commerce | [Open](https://field-to-family.vercel.app/) | [GitHub](https://github.com/ruthvikreddyv/field-to-family) |
-| [LendFundz](#lendfundz) | Personal-finance education | [Open](https://lendfundz.vercel.app/) | Private |
-| [Seva Pravaham](#seva-pravaham) | Civic technology | [Open](https://seva-pravaham.vercel.app/) | Private |
-| [Opollo Medical](#opollo-medical) | Local commerce | [Open](https://opollo-medical-vantimamidi.vercel.app/) | Private |
-| [SkyGuard AI](#skyguard-ai) | Simulated RF research | [Overview](https://ruthvik-portfolio-gules.vercel.app/#projects) | Private |
-| [Personal Portfolio](#personal-portfolio) | Research and software portfolio | [Open](https://ruthvik-portfolio-gules.vercel.app/) | [GitHub](https://github.com/ruthvikreddyv/ruthvik-portfolio) |
 
 ## Visualization showcase
 
